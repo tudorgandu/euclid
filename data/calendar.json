@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-10-07",
+  "actualizat": "2026-11-30",
   "nota": "Date verificate din surse publice. Status: publicat = confirmat din sursă; de_verificat = sursă contradictorie sau incompletă; nepublicat = nu există încă anunț oficial.",
   "intrari": [
     {
@@ -369,6 +369,25 @@
       "verificat_la": "2026-10-07"
     },
     {
+      "id": "en-vi-2027",
+      "tip": "testare",
+      "nume": "Evaluarea Națională — clasa a VI-a",
+      "scoala": null,
+      "oras": "Național (toate școlile)",
+      "clase": "VI",
+      "an_scolar": "2026-2027",
+      "data": "2027-06-22",
+      "data_text": "22 iunie 2027: limba și literatura română; 24 iunie: matematică; 25 iunie: limba maternă. Rezultate inițiale: 30 iunie 2027; rezultate finale: 7 iulie 2027",
+      "status": "de_verificat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/oficial-calendar-evaluarea-nationala-2027-probele-scrise-au-loc-intre-22-si-25-iunie-iar-rezultatele-initiale-se-afiseaza-pe-30-iunie-noi-reguli-pentru-corectarea-lucrarilor/amp/"
+      ],
+      "verificat_la": "2026-11-30"
+    },
+    {
       "id": "simulare-viii-iasi-2026",
       "tip": "testare",
       "nume": "Simulare Evaluarea Națională — clasa a VIII-a (județul Iași)",
@@ -386,6 +405,25 @@
         "https://www.bzi.ro/simularile-examenelor-nationale-2026-incep-pe-16-martie-aproape-13-000-de-elevi-din-iasi-sustin-testarile-din-martie-5479518"
       ],
       "verificat_la": "2026-10-07"
+    },
+    {
+      "id": "simulare-viii-2027",
+      "tip": "testare",
+      "nume": "Simulare Evaluarea Națională — clasa a VIII-a (național, inclusiv Iași)",
+      "scoala": null,
+      "oras": "Național",
+      "clase": "VIII",
+      "an_scolar": "2026-2027",
+      "data": "2027-03-16",
+      "data_text": "16 martie 2027 (limba română), 17 martie (matematică), 18 martie (limba maternă); rezultate 30 martie 2027. Date din proiectul de calendar în consultare publică; articolul edupedu din 20 oct. 2026 se numește „oficial”, dar nu a fost citit",
+      "status": "de_verificat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/simulare-evaluarea-nationala-2027-probele-scrise-vor-avea-loc-in-perioada-16-18-martie-2027-iar-rezultatele-vor-fi-comunicate-elevilor-pe-30-martie/amp/"
+      ],
+      "verificat_la": "2026-11-30"
     },
     {
       "id": "lumina-math-2024",
@@ -422,6 +460,29 @@
       "link_inscriere": null,
       "surse": [],
       "verificat_la": "2026-10-07"
+    },
+    {
+      "id": "campiomate-2027",
+      "tip": "concurs",
+      "nume": "CampioMATE 2027 (campionat național de matematică pe echipe)",
+      "scoala": null,
+      "oras": "Național (online și etape)",
+      "clase": "gimnaziu",
+      "an_scolar": "2026-2027",
+      "data": null,
+      "data_text": "testele tehnice 2–4 noiembrie 2026; calificări 5–23 noiembrie 2026; runde de campionat din ianuarie 2027; gala națională în iunie 2027",
+      "status": "de_verificat",
+      "site": null,
+      "inscriere": {
+        "de": null,
+        "pana": "2026-10-31",
+        "nota": "Înscriere gratuită până la 31 octombrie 2026 (termenul a trecut)"
+      },
+      "link_inscriere": null,
+      "surse": [
+        "https://spotmedia.ro/stiri/educatie/campiomate-campionatul-national-de-matematica-pe-echipe-care-atrage-copiii-in-jocul-matematicii-a-dat-startul-inscrierilor-pentru-editia-2027"
+      ],
+      "verificat_la": "2026-11-30"
     }
   ]
 }
