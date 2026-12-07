@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-10-07",
+  "actualizat": "2026-12-07",
   "nota": "Date verificate din surse publice. Status: publicat = confirmat din sursă; de_verificat = sursă contradictorie sau incompletă; nepublicat = nu există încă anunț oficial.",
   "intrari": [
     {
@@ -14,13 +14,18 @@
       "data_text": null,
       "status": "publicat",
       "site": "https://www.cnvais.ro",
-      "inscriere": null,
+      "inscriere": {
+        "de": "2026-05-15",
+        "pana": "2026-05-29",
+        "nota": "Înscrieri la secretariat, 10:00–14:00 (CNVA)"
+      },
       "link_inscriere": null,
       "surse": [
         "https://www.bzi.ro/incepe-admiterea-in-clasa-a-v-a-la-colegiile-de-top-din-iasi-elevii-nu-vor-putea-participa-la-mai-multe-concursuri-din-cauza-calendarului-restrans-5530591",
-        "https://cnvais.ro/sites/default/files/articol/2026/03/regulamentul-concursului-euclid_nou_2025_2026-final.pdf"
+        "https://cnvais.ro/sites/default/files/articol/2026/03/regulamentul-concursului-euclid_nou_2025_2026-final.pdf",
+        "https://cnvais.ro/oferta-educationala-la-clasa-v-pentru-anul-scolar-2026-2027"
       ],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-07"
     },
     {
       "id": "euclid-2027",
@@ -126,14 +131,15 @@
       "an_scolar": "2026-2027",
       "data": "2026-05-09",
       "data_text": null,
-      "status": "de_verificat",
+      "status": "publicat",
       "site": "https://colegiulnationaliasi.ro",
       "inscriere": null,
       "link_inscriere": null,
       "surse": [
-        "https://www.bzi.ro/incepe-admiterea-in-clasa-a-v-a-la-colegiile-de-top-din-iasi-elevii-nu-vor-putea-participa-la-mai-multe-concursuri-din-cauza-calendarului-restrans-5530591"
+        "https://isjiasi.ro/2026/03/24/calendarul-testarilor-pentru-inscrierea-in-clasa-a-v-a-an-scolar-2026-2027/",
+        "https://www.radioiasi.ro/stiri/prim-plan/colegiile-de-elita-din-iasi-dau-startul-admiterii-pentru-clasa-a-v-a-peste-1-000-de-elevi-se-lupta-pentru-un-loc-la-unul-dintre-cele-4-licee-care-sustin-maine-probele/"
       ],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-07"
     },
     {
       "id": "alexandru-myller-2027",
@@ -293,8 +299,11 @@
       "site": null,
       "inscriere": null,
       "link_inscriere": null,
-      "surse": [],
-      "verificat_la": "2026-10-07"
+      "surse": [
+        "https://www.edupedu.ro/olimpiada-nationala-de-matematica-2027-programele-pentru-elevii-de-gimnaziu-si-liceu-etapele-locala-judeteana-si-nationala-publicate-de-societatea-de-stiinte-matematice-din-romania-descarca/",
+        "https://www.portalinvatamant.ro/articole/concursuri-si-olimpiade-21/regulament-olimpiada-de-matematica-2027-elevii-ar-putea-sustine-probele-online-schimbari-la-notare-si-criteriile-de-departajare-14855.html"
+      ],
+      "verificat_la": "2026-12-07"
     },
     {
       "id": "cangurul-2027",
@@ -312,6 +321,54 @@
       "link_inscriere": null,
       "surse": [],
       "verificat_la": "2026-10-07"
+    },
+    {
+      "id": "cangurasul-2026",
+      "tip": "concurs",
+      "nume": "Cangurașul Matematician",
+      "scoala": null,
+      "oras": null,
+      "clase": "pregătitoare–IV",
+      "an_scolar": "2026-2027",
+      "data": "2026-12-17",
+      "data_text": "17 decembrie 2026 (proba online 17–21 decembrie 2026)",
+      "status": "publicat",
+      "site": "https://www.cangurul.ro",
+      "inscriere": {
+        "de": null,
+        "pana": null,
+        "nota": "Termen contradictoriu între surse: 4 decembrie (cangurul.ro) vs 7 decembrie (romaniapozitiva) pentru școli; online până la susținerea testului"
+      },
+      "link_inscriere": null,
+      "surse": [
+        "https://www.cangurul.ro/concurs/cangurul-matematician",
+        "https://www.romaniapozitiva.ro/educatie/cangurasul-matematician-revine-pe-17-decembrie-2026-elevii-din-clasele-pregatitoare-clasa-a-iv-a-sunt-invitati-sa-isi-testeze-logica-creativitatea-si-intuitia/"
+      ],
+      "verificat_la": "2026-12-07"
+    },
+    {
+      "id": "campiomate-2027",
+      "tip": "concurs",
+      "nume": "CampioMATE (matematică pe echipe)",
+      "scoala": null,
+      "oras": null,
+      "clase": "gimnaziu",
+      "an_scolar": "2026-2027",
+      "data": null,
+      "data_text": "Calificări 5–23 noiembrie 2026; etapele de campionat din ianuarie 2027; gala națională în iunie 2027",
+      "status": "publicat",
+      "site": "https://campiomate.ro",
+      "inscriere": {
+        "de": "2026-10-05",
+        "pana": "2026-10-31",
+        "nota": "Înscrieri gratuite pe campiomate.ro"
+      },
+      "link_inscriere": null,
+      "surse": [
+        "https://tribunainvatamantului.ro/campiomate-a-deschis-inscrierile-pentru-editia-2027/",
+        "https://visulromanesc.ro/povesti/campiomate-campionat-national-matematica-echipe-editia-2027"
+      ],
+      "verificat_la": "2026-12-07"
     },
     {
       "id": "en-iv-2026",
@@ -369,6 +426,30 @@
       "verificat_la": "2026-10-07"
     },
     {
+      "id": "en-viii-2027",
+      "tip": "testare",
+      "nume": "Evaluarea Națională clasa a VIII-a",
+      "scoala": null,
+      "oras": null,
+      "clase": "VIII",
+      "an_scolar": "2026-2027",
+      "data": "2027-06-22",
+      "data_text": "Română 22 iunie, matematică 24 iunie, limba maternă 25 iunie 2027; simulare 16–18 martie 2027",
+      "status": "de_verificat",
+      "site": null,
+      "inscriere": {
+        "de": "2027-06-07",
+        "pana": "2027-06-11",
+        "nota": "Înscriere la EVNAT (din presă)"
+      },
+      "link_inscriere": null,
+      "surse": [
+        "https://www.digi24.ro/stiri/actualitate/educatie/evaluarea-nationala-2027-ministerul-educatiei-a-anuntat-calendarul-oficial-cand-au-loc-simularea-si-examenul-4000119",
+        "https://www.garbo.ro/articol/Familie/44263/evaluarea-nationala-2027-calendar-oficial-probe-scrise-intre-22-si-25-iunie.html"
+      ],
+      "verificat_la": "2026-12-07"
+    },
+    {
       "id": "simulare-viii-iasi-2026",
       "tip": "testare",
       "nume": "Simulare Evaluarea Națională — clasa a VIII-a (județul Iași)",
@@ -409,19 +490,27 @@
     {
       "id": "lumina-math-2027",
       "tip": "concurs",
-      "nume": "LuminaMath (național)",
+      "nume": "LuminaMath (matematică)",
       "scoala": null,
-      "oras": "Național",
-      "clase": "necunoscut",
+      "oras": null,
+      "clase": "II–VIII",
       "an_scolar": "2026-2027",
-      "data": null,
-      "data_text": null,
-      "status": "nepublicat",
-      "site": null,
-      "inscriere": null,
+      "data": "2026-12-05",
+      "data_text": "Online: 3 noiembrie 2026 (primar), 5 noiembrie 2026 (gimnazial); etapa scrisă 5 decembrie 2026; rezultate finale 15 ianuarie 2027",
+      "status": "publicat",
+      "site": "https://www.luminamath.org",
+      "inscriere": {
+        "de": "2026-09-08",
+        "pana": "2026-10-31",
+        "nota": "Înscrieri pe www.luminamath.org"
+      },
       "link_inscriere": null,
-      "surse": [],
-      "verificat_la": "2026-10-07"
+      "surse": [
+        "https://luminamath.org/regulament.html",
+        "https://risenews.ro/luminamath-2026-inscrierile-pentru-editia-aniversara-sunt-deschise-cand-au-loc-probele-si-cand-se-afiseaza-rezultatele/",
+        "https://isj.educv.ro/content/22291/Concursul-de-Matematic%C4%83-LuminaMath-%C3%8Enscrieri-p%C3%A2n%C4%83-la-data-de-31-OCTOMBRIE-2026"
+      ],
+      "verificat_la": "2026-12-07"
     }
   ]
 }
