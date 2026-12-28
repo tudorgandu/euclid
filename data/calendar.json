@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-10-07",
+  "actualizat": "2026-12-28",
   "nota": "Date verificate din surse publice. Status: publicat = confirmat din sursă; de_verificat = sursă contradictorie sau incompletă; nepublicat = nu există încă anunț oficial.",
   "intrari": [
     {
@@ -37,7 +37,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "traian-lalescu-2026",
@@ -78,7 +78,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "eminent-2026",
@@ -114,7 +114,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "alexandru-myller-2026",
@@ -150,7 +150,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "cantemir-junior-2026",
@@ -186,7 +186,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "urmasii-moisil-2026",
@@ -222,7 +222,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "leris-2026",
@@ -258,7 +258,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "onm-2026-local",
@@ -293,8 +293,48 @@
       "site": null,
       "inscriere": null,
       "link_inscriere": null,
-      "surse": [],
-      "verificat_la": "2026-10-07"
+      "surse": [
+        "https://www.edupedu.ro/olimpiada-nationala-de-matematica-2027-programele-pentru-elevii-de-gimnaziu-si-liceu-etapele-locala-judeteana-si-nationala-publicate-de-societatea-de-stiinte-matematice-din-romania-descarca/amp/"
+      ],
+      "verificat_la": "2026-12-28"
+    },
+    {
+      "id": "onm-2027-national-liceu",
+      "tip": "olimpiada",
+      "nume": "Olimpiada Națională de Matematică — etapa națională (liceu)",
+      "scoala": null,
+      "oras": "Suceava",
+      "clase": "IX–XII",
+      "an_scolar": "2026-2027",
+      "data": "2027-03-29",
+      "data_text": "29 martie – 3 aprilie 2027, Suceava",
+      "status": "publicat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/ultima-ora-calendare-olimpiade-si-concursuri-scolare-2027-aproape-jumatate-dintre-olimpiade-vor-fi-organizate-si-sustinute-de-universitati-anunta-ministerul-educatiei/amp/"
+      ],
+      "verificat_la": "2026-12-28"
+    },
+    {
+      "id": "onm-2027-national-gimnaziu",
+      "tip": "olimpiada",
+      "nume": "Olimpiada Națională de Matematică — etapa națională (gimnaziu)",
+      "scoala": null,
+      "oras": "Târgu Jiu",
+      "clase": "V–VIII",
+      "an_scolar": "2026-2027",
+      "data": "2027-04-18",
+      "data_text": "18 – 23 aprilie 2027, Târgu Jiu",
+      "status": "publicat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/ultima-ora-calendare-olimpiade-si-concursuri-scolare-2027-aproape-jumatate-dintre-olimpiade-vor-fi-organizate-si-sustinute-de-universitati-anunta-ministerul-educatiei/amp/"
+      ],
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "cangurul-2027",
@@ -311,7 +351,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "en-iv-2026",
@@ -340,14 +380,16 @@
       "oras": "Național (toate școlile)",
       "clase": "IV",
       "an_scolar": "2026-2027",
-      "data": null,
-      "data_text": null,
-      "status": "nepublicat",
+      "data": "2027-05-05",
+      "data_text": "PROIECT (în consultare publică, nu e încă ordin): 5 mai 2027 (română), 6 mai (matematică și științe), 7 mai (limba maternă)",
+      "status": "de_verificat",
       "site": null,
       "inscriere": null,
       "link_inscriere": null,
-      "surse": [],
-      "verificat_la": "2026-10-07"
+      "surse": [
+        "https://www.edupedu.ro/calendar-evaluarea-nationala-2027-elevii-de-clasa-a-iv-a-vor-sustine-primele-teste-pe-5-mai-urmati-de-cei-de-clasa-a-ii-a-si-de-clasa-a-vi-a-proiect-testele-vor-fi-elaborate-pe-baza-standardelor/"
+      ],
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "en-vi-2026",
@@ -369,6 +411,25 @@
       "verificat_la": "2026-10-07"
     },
     {
+      "id": "en-vi-2027",
+      "tip": "testare",
+      "nume": "Evaluarea Națională — clasa a VI-a",
+      "scoala": null,
+      "oras": "Național (toate școlile)",
+      "clase": "VI",
+      "an_scolar": "2026-2027",
+      "data": "2027-05-18",
+      "data_text": "PROIECT (în consultare publică, nu e încă ordin): 18 mai 2027 (română), 19 mai (matematică și științe), 20 mai (limba maternă)",
+      "status": "de_verificat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/calendar-evaluarea-nationala-2027-elevii-de-clasa-a-iv-a-vor-sustine-primele-teste-pe-5-mai-urmati-de-cei-de-clasa-a-ii-a-si-de-clasa-a-vi-a-proiect-testele-vor-fi-elaborate-pe-baza-standardelor/"
+      ],
+      "verificat_la": "2026-12-28"
+    },
+    {
       "id": "simulare-viii-iasi-2026",
       "tip": "testare",
       "nume": "Simulare Evaluarea Națională — clasa a VIII-a (județul Iași)",
@@ -386,6 +447,44 @@
         "https://www.bzi.ro/simularile-examenelor-nationale-2026-incep-pe-16-martie-aproape-13-000-de-elevi-din-iasi-sustin-testarile-din-martie-5479518"
       ],
       "verificat_la": "2026-10-07"
+    },
+    {
+      "id": "simulare-viii-2027",
+      "tip": "testare",
+      "nume": "Simulare Evaluarea Națională — clasa a VIII-a",
+      "scoala": null,
+      "oras": "Național",
+      "clase": "VIII",
+      "an_scolar": "2026-2027",
+      "data": "2027-03-16",
+      "data_text": "16 martie 2027 (română), 17 martie (matematică), 18 martie (limba maternă); comunicarea rezultatelor: 30 martie 2027",
+      "status": "publicat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/oficial-calendar-simulare-evaluarea-nationala-2027-elevii-vor-sustine-probele-scrise-in-perioada-16-18-martie-rezultatele-vor-fi-comunicate-pe-30-martie/amp/"
+      ],
+      "verificat_la": "2026-12-28"
+    },
+    {
+      "id": "en-viii-2027",
+      "tip": "testare",
+      "nume": "Evaluarea Națională — clasa a VIII-a",
+      "scoala": null,
+      "oras": "Național (toate școlile)",
+      "clase": "VIII",
+      "an_scolar": "2026-2027",
+      "data": "2027-06-22",
+      "data_text": "22 iunie 2027 (română), 24 iunie (matematică), 25 iunie (limba maternă); înscriere 7–11 iunie; rezultate inițiale 30 iunie; finale 7 iulie 2027",
+      "status": "publicat",
+      "site": null,
+      "inscriere": null,
+      "link_inscriere": null,
+      "surse": [
+        "https://www.edupedu.ro/oficial-calendar-evaluarea-nationala-2027-probele-scrise-au-loc-intre-22-si-25-iunie-iar-rezultatele-initiale-se-afiseaza-pe-30-iunie-noi-reguli-pentru-corectarea-lucrarilor/amp/"
+      ],
+      "verificat_la": "2026-12-28"
     },
     {
       "id": "lumina-math-2024",
@@ -421,7 +520,7 @@
       "inscriere": null,
       "link_inscriere": null,
       "surse": [],
-      "verificat_la": "2026-10-07"
+      "verificat_la": "2026-12-28"
     }
   ]
 }
